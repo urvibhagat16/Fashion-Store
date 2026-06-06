@@ -1,0 +1,11 @@
+.hero{
+  height:500px;
+  background-image:url("https://images.unsplash.com/photo-1441986300917-64674bd600d8");
+  background-size:cover;
+  background-position:center;
+  color:rgb(241, 249, 9);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}

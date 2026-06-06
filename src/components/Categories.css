@@ -1,0 +1,16 @@
+.categories{
+  text-align:center;
+  padding:40px;
+}
+
+.box{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.box div{
+  padding:20px;
+  background:#ddd;
+  border-radius:10px;
+}
